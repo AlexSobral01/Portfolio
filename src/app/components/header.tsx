@@ -3,7 +3,7 @@ import { Button } from "./button";
 
 export default function Header(){
     return(
-        <header className="md:w-4/12 md:m-3 md:px-10 md:py-12 md:border md:rounded-xl md:fixed">
+        <header className="md:w-3/12 md:m-3 md:px-10 md:py-12 md:border md:rounded-xl md:fixed">
           <div>
             <div className="flex flex-col-reverse md:flex-col"> 
               <div className="flex gap-2 justify-center items-center md:justify-between">
