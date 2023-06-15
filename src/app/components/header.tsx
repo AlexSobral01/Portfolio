@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Button } from "./button";
 
 export default function Header(){
@@ -15,7 +14,7 @@ export default function Header(){
                 </div>
               </div>
               <div className="foto">
-                <Image
+                <img
                 src="/profile_photo.jpg"
                 alt=""
                 width={200}
