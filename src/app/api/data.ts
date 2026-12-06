@@ -22,10 +22,9 @@ export const projectData = [
   {
     id: 3,
     picture: `project3.png`,
-    title: 'Calculator',
+    title: 'Blog using Express',
     description:
-      'Its a just calculator I made with React and it was my first project using React. I learned a lot with this project as this website I made using React and Next.',
-    gitHubLink: 'https://github.com/AlexSobral01/calculator_with_react',
-    site: 'https://calculator-with-react-five.vercel.app/',
+      'A web-based blog application built with Node.js and Express, using EJS for server-side page rendering and Sequelize for database communication. The project allows articles to be organized and published by category, while providing an administrative structure for content management.',
+    site: 'https://blog-using-express.vercel.app/',
   },
 ];
