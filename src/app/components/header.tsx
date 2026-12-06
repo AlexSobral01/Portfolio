@@ -10,7 +10,7 @@ export default function Header(){
                   <h1 className="text-xl font-bold">Alex Sobral</h1>
                 </div>
                 <div>
-                  <p className="text-xl font-bold text-green-400 md:font-thin md:text-white md:text-xs">web developer</p>
+                  <p className="text-xl font-bold text-green-400 md:font-thin md:text-white md:text-xs">Web Developer</p>
                 </div>
               </div>
               <div className="foto">
@@ -19,7 +19,7 @@ export default function Header(){
                 alt=""
                 width={200}
                 height={200} 
-                className="rounded-full border m-auto my-6 md:rounded-xl md:my-7 md:border-none md:my-5"/>
+                className="rounded-full border m-auto my-6 md:rounded-xl md:border-none md:my-5"/>
               </div>
             </div>
             <div className="text-center my-1">
