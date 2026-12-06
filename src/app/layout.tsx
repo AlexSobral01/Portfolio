@@ -7,8 +7,8 @@ const inter = Poppins({
 })
 
 export const metadata = {
-  title: 'test app',
-  description: 'only a app to test',
+  title: 'Portfolio',
+  description: 'My personal portfolio app',
 }
 
 export default function RootLayout({

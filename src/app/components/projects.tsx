@@ -1,4 +1,3 @@
-import Image from 'next/image'
 import { projectData } from '../api/data'
 import SectionTitle from './sectionTitle'
 
@@ -7,9 +6,9 @@ export default function Projects(){
 
       <>
         <SectionTitle text="Projects" />
-        <div className='w-96 shadow-white'>
+        <div className='flex flex-wrap gap-4 shadow-white'>
           {projectData.map((data:any) => (
-          <div key={data.id} className='my-10 p-2 rounded-lg bg-green-600'>
+          <div key={data.id} className='w-64 md:w-96 p-2 rounded-lg bg-green-600'>
             <img 
             src={`/projects/${data.picture}`}
             width={400}
