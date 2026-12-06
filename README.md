@@ -1,34 +1,64 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Alex Sobral — Personal Portfolio
 
-## Getting Started
+A personal portfolio website built to showcase my projects, introduce myself, and share my journey as a developer.
 
-First, run the development server:
+## Live Preview
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-```
+[Visit my portfolio](https://portfolio-ozloa87v9-alex-sobrals-projects.vercel.app/)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## About the Project
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+This portfolio was created to present my work and development journey in a simple and modern interface.
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+It includes an introduction, information about me, and a collection of projects I've developed while learning and exploring different technologies.
 
-## Learn More
+## Features
 
-To learn more about Next.js, take a look at the following resources:
+- Personal introduction and About Me section
+- Projects showcase with repository and live demo links
+- Responsive layout
+- Animated text effects
+- Smooth animations and interactive project cards
+- Modern UI with Tailwind CSS
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Technologies
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+- **React** — UI development
+- **TypeScript** — Type safety
+- **Tailwind CSS** — Styling and responsive design
+- **Framer Motion** — UI animations
+- **React Type Animation** — Typing animations
+- **Vercel** — Deployment
 
-## Deploy on Vercel
+## Featured Projects
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Rick and Morty Character Explorer
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+A project developed to explore API integration and practice frontend development.
+
+- [Repository](https://github.com/AlexSobral01/character-RickAndMorty)
+- [Live Demo](https://alexsobral01.github.io/character-RickAndMorty/)
+
+### Pokédex
+
+An interactive Pokédex built with Next.js and the PokéAPI, allowing users to explore Pokémon and their information.
+
+- [Repository](https://github.com/AlexSobral01/Pokedex)
+- [Live Demo](https://pokedex-hazel-rho.vercel.app/)
+
+### Blog using Express
+
+A blog application built with Node.js, Express, EJS, and Sequelize, featuring article management and an administrative system.
+
+- [Repository](https://github.com/AlexSobral01/Blog-using-express)
+- [Live Demo](https://blog-using-express.vercel.app/)
+
+## Author
+
+**Alex Sobral**
+
+- [GitHub](https://github.com/AlexSobral01)
+
+---
+
+Thanks for checking out my portfolio!
